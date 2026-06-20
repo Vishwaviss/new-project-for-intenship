@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Playfair+Display:ital,wght@1,600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --font-serif: "Playfair Display", Georgia, serif;
+  
+  --color-clean-bg: #F5F5F3;
+  --color-clean-ink: #1A1A1A;
+  --color-clean-accent: #2A52BE;
+  --color-clean-muted: #717171;
+  --color-clean-line: rgba(0, 0, 0, 0.08);
+  --color-clean-line-hover: rgba(0, 0, 0, 0.15);
+}
+
+:root {
+  --bg: #F5F5F3;
+  --ink: #1A1A1A;
+  --accent: #2A52BE;
+  --muted: #717171;
+  --line: rgba(0,0,0,0.08);
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-sans);
+}
+
+/* Custom minimal scrollbar for that clean terminal/agency look */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--line);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 0, 0, 0.16);
+}

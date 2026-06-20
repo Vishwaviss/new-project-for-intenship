@@ -1,0 +1,6 @@
+{
+  "name": "Explainable Retail Sales Forecasting & Analytics",
+  "description": "An end-to-end Machine Learning-powered Retail Sales Forecasting and Business Analytics dashboard with real-time model training, tuning, SHAP explainability, and AI business recommendations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
